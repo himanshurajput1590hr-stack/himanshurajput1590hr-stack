@@ -1,6 +1,5 @@
 ## Hi there 👋 
 
-Here are some ideas to get you started: 
 - 🔭 I’m currently working on  Full Stack developer... -
 -  🌱 I’m currently learning  Backend... -
 -   👯 I’m looking to collaborate on full stack developer-->
